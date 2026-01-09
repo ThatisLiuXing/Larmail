@@ -40,12 +40,6 @@ platforms:
     name: "凤凰网"
   - id: "tieba"
     name: "贴吧"
-  - id: "weibo"
-    name: "微博"
-  - id: "douyin"
-    name: "抖音"
-  - id: "zhihu"
-    name: "知乎"
 
 
 # ===============================================================
@@ -83,6 +77,7 @@ rss:
     - id: "hacker-news"
       name: "Hacker News"
       url: "https://hnrss.org/frontpage"
+      enabled: false
       # max_age_days: 1               # 示例：只推送1天内的文章
 
     - id: "ruanyifeng"
